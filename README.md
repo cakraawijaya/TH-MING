@@ -12,7 +12,7 @@ This project focuses on real-time temperature and humidity monitoring using the 
 ## Project Requirements
 | Part | Description |
 | --- | --- |
-| Development Board | ESP32-S3 DEVKIT-C N16R8 + Antenna |
+| Development Board | ESP32-S3 DEVKIT-C N16R8 |
 | Code Editor | Visual Studio Code - PlatformIO IDE |
 | Framework | Arduino |
 | Driver | CP210X USB Driver |
