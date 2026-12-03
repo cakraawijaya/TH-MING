@@ -21,6 +21,10 @@ const char* password = "YOUR_WIFI_PASSWORD";
 const char* mqtt_server = "broker.emqx.io";
 #define PUBLISH_TOPIC "YOUR_TOPIC_LEVEL1/sht20"
 
+// Publish configuration
+// If you want to always publish, set it to false
+#define PUBLISH_ONLY_IF_CHANGED true
+
 
 WiFiClient espClient;
 PubSubClient mqtt(espClient);
@@ -87,7 +91,6 @@ void loop() {
     
     result[0] = modbus.getResponseBuffer(0x00);
     result[1] = modbus.getResponseBuffer(0x01);
-      
     
     float temperature = result[0] / 10.f;
     float humidity = result[1] / 10.f;
@@ -98,7 +101,9 @@ void loop() {
     // Check whether the sensor data has changed
     bool dataChanged = firstData || temperature != previousTemperature || humidity != previousHumidity;
 
-    if (dataChanged) {
+    bool shouldPublish = PUBLISH_ONLY_IF_CHANGED ? dataChanged : true;
+
+    if (shouldPublish) {
       
       Serial0.println("Data changed, sending to MQTT");
 
