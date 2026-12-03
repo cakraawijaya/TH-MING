@@ -68,7 +68,13 @@ void setup() {
 
   // Initialize MQTT
   mqtt.setServer(mqtt_server, 1883);
-  mqtt.connect("ESP32 MODBUS");
+  String clientId = "ESP32-MODBUS-" + WiFi.macAddress();
+
+  Serial0.println("===================================================");
+  Serial0.println("MQTT Client ID: " + clientId);
+  Serial0.println("===================================================\n");
+
+  mqtt.connect(clientId.c_str());
 }
 
 void loop() {
