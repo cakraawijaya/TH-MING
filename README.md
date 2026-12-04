@@ -25,6 +25,197 @@ This project focuses on real-time temperature and humidity monitoring using the 
 | Arduino Library | • WiFi (default)<br>• PubSubClient by Nick O'Leary (Version: 2.8)<br>• ArduinoJson by Benoit Blanchon (Version: 6.19.4)<br>• ModbusMaster by Doc Walker (Version: 2.0.1) |
 | Node-RED Pallete | • node-red (default)<br>• node-red-contrib-influxdb |
 | Sensor | XY-MD02: Temperature & Humidity Sensor (x1) |
-| Other Components | • USB type C Cable - USB type A (x1)<br>• ESP32-S3 DEVKIT-C N16R8 expansion board (x1)<br>• Jumper cable (1 set)<br>• Socket female jack DC (x1)<br>• Adaptor DC 5V (x1)<br>• Adaptor DC 9V 1A (x1)<br>• MAX485 TTL to RS-485 Converter (x1)<br>• PCB Dot Matrix Single Layer (x1)<br>• Project Box X5 (x1)<br>• Screws (x4)<br>• Bolts M3 x 12 (x6)<br>• Bolts M3 x 16 (x2)<br>• Bolts M4 x 30 (x2)<br>• Nuts M3 (x10)<br>• Nuts M4 (x2) |
+| Other Components | • USB type C Cable - USB type A (x1)<br>• ESP32-S3 DEVKIT-C N16R8 expansion board (x1)<br>• Jumper cable (1 set)<br>• Socket female jack DC (x1)<br>• Adaptor DC 5V (x1)<br>• Adaptor DC 9V 1A (x1)<br>• MAX485 TTL to RS-485 Converter (x1)<br>• PCB Dot Matrix Single Layer (x1)<br>• Header Pin Female Single Row 1x40 (x1)<br>• Header Pin Female Double Row 2x40 (x1)<br>• Project Box X5 (x1)<br>• Screws (x4)<br>• Bolts M3 x 12 (x6)<br>• Bolts M3 x 16 (x2)<br>• Bolts M4 x 30 (x2)<br>• Nuts M3 (x10)<br>• Nuts M4 (x2) |
 
 <br><br>
+
+## Download & Install
+1. Arduino IDE
+
+   <table><tr><td width="810">
+
+   ```
+   https://bit.ly/ArduinoIDE_Installer
+   ```
+
+   </td></tr></table><br>
+
+2. CP210X USB Driver
+
+   <table><tr><td width="810">
+   
+   ```
+   https://bit.ly/CP210X_USBdriver
+   ```
+
+   </td></tr></table><br>
+
+3. NodeJS
+   <table><tr><td width="810">
+
+   ```
+   https://nodejs.org/en/download/prebuilt-installer
+   ```
+
+   </td></tr></table>
+   
+<br><br>
+
+## Project Designs
+
+<table>
+<tr>
+<th width="840">Architecture</th>
+</tr>
+<tr>
+<td align="center"><img src="Assets/Documentation/Diagram/Architecture.jpg" alt="architecture"></td>
+</tr>
+</table>
+<table>
+<tr>
+<th width="840">Software Design</th>
+</tr>
+<tr>
+<td align="center"><img src="Assets/Documentation/Diagram/Flowchart Firmware.jpg" alt="flowchart"></td>
+</tr>
+</table>
+<table>
+<tr>
+<th width="420">Pictorial Diagram</th>
+<th width="420">Block Diagram</th>
+</tr>
+<tr>
+<td align="center"><img src="Assets/Documentation/Diagram/Pictorial Diagram.jpg" alt="pictorial-diagram"></td>
+<td align="center"><img src="Assets/Documentation/Diagram/Block Diagram.jpg" alt="block-diagram"></td>
+</tr>
+</table>
+<table>
+<tr>
+<th width="840">Wiring</th>
+</tr>
+<tr>
+<td align="center"><img src="Assets/Documentation/Table/Device Wiring.jpg" alt="wiring"></td>
+</tr>
+</table>
+
+<br><br>
+
+## PlatformIO Setup
+Coming Soon
+
+<br><br>
+
+## InfluxDB Setup
+Coming Soon
+
+<br><br>
+
+## Node-RED Setup
+1. Open ``` Command Prompt (CMD) ```, then enter the following command to install Node-RED :
+
+   <table><tr><td width="810">
+
+   ```
+   npm install -g --unsafe-perm node-red
+   ```
+
+   </td></tr></table>
+
+   Wait until the installation is complete.<br><br>
+   
+2. To keep Node-RED secure, You need to set up authentication by running the following command :
+
+   <table><tr><td width="810">
+
+   ```
+   node-red admin init
+   ```
+
+   </td></tr></table>
+
+   Please select the option as shown in the ``` Node-RED Authentication ``` section of Highlights. For the username and password, please choose your own as needed.<br><br>
+   
+3. Next, run Node-RED using the following command :
+
+   <table><tr><td width="810">
+
+   ```
+   node-red
+   ```
+
+   </td></tr></table>
+
+   Wait until the initialization process is complete and a message appears indicating that the server has started successfully.<br><br>
+
+4. After that, Node-RED is ready to be accessed via a web browser using the device's IP address on port 1880.<br><br>
+
+5. Then log in using the account you have configured as a security measure in Node-RED.<br><br>
+
+6. Install all the required Node-RED palettes.<br><br>
+
+7. Open the ``` Import ``` menu in Node-RED, then import ``` flow_nodered.json ``` in the ``` Automatic-Weather-System/Src/ ``` directory. Make sure all Node-RED flows have been successfully loaded.<br><br>
+
+8. Then, to run the flow, click ``` Deploy ```.
+
+<br><br>
+
+## Grafana Setup
+Coming Soon
+
+<br><br>
+
+## Get Started
+1. Download and extract this repository.<br><br>
+    
+2. Make sure you have the necessary electronic components.<br><br>
+   
+3. Make sure your components are designed according to the diagram.<br><br>
+      
+4. Configure your device according to the settings above.<br><br> 
+ 
+5. Please enjoy [Done].
+
+<br><br>
+
+## Highlights
+
+<table>
+<tr>
+<th width="840" colspan="5">Enclosed Device</th>
+</tr>
+<tr>
+<td width="168" align="center"><img src="Assets/Documentation/Experiment/Cover/Device-1.jpg" alt="device-1"></td>
+<td width="168" align="center"><img src="Assets/Documentation/Experiment/Cover/Device-2.jpg" alt="device-2"></td>
+<td width="168" align="center"><img src="Assets/Documentation/Experiment/Cover/Device-3.jpg" alt="device-3"></td>
+<td width="168" align="center"><img src="Assets/Documentation/Experiment/Cover/Device-4.jpg" alt="device-4"></td>
+<td width="168" align="center"><img src="Assets/Documentation/Experiment/Cover/Device-5.jpg" alt="device-5"></td>
+</tr>
+</table>
+<table>
+<tr>
+<th width="840" colspan="2">Node-RED Authentication</th>
+</tr>
+<tr>
+<td width="420" align="center"><img src="Assets/Documentation/Experiment/NodeRED Admin/Config-1.jpg" alt="config-1"></td>
+<td width="420" align="center"><img src="Assets/Documentation/Experiment/NodeRED Admin/Config-2.jpg" alt="config-2"></td>
+</tr>
+<tr>
+<td width="840" colspan="2" align="center"><img src="Assets/Documentation/Experiment/NodeRED Admin/Login.jpg" alt="login"></td>
+</tr>
+</table>
+
+<br><br>
+
+## Disclaimer
+This application is my own work and is not the result of plagiarism from other people's research or work, except those related to third party services which include: libraries, frameworks, and so on.
+
+<br><br>
+
+## LICENSE
+MIT License - Copyright © 2026 - Devan C. M. Wijaya, S.Kom
+
+Permission is hereby granted without charge to any person obtaining a copy of this software and the software-related documentation files to deal in them without restriction, including without limitation the right to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons receiving the Software to be furnished therewith on the following terms:
+
+The above copyright notice and this permission notice must accompany all copies or substantial portions of the Software.
+
+IN ANY EVENT, THE AUTHOR OR COPYRIGHT HOLDER HEREIN RETAINS FULL OWNERSHIP RIGHTS. THE SOFTWARE IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, THEREFORE IF ANY DAMAGE, LOSS, OR OTHERWISE ARISES FROM THE USE OR OTHER DEALINGS IN THE SOFTWARE, THE AUTHOR OR COPYRIGHT HOLDER SHALL NOT BE LIABLE, AS THE USE OF THE SOFTWARE IS NOT COMPELLED AT ALL, SO THE RISK IS YOUR OWN.
