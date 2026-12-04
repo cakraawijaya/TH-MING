@@ -16,11 +16,14 @@ This project focuses on real-time temperature and humidity monitoring using the 
 | Code Editor | Visual Studio Code - PlatformIO IDE |
 | Framework | Arduino |
 | Driver | CP210X USB Driver |
-| Technology Stack | • Mosquitto MQTT Broker<br>• InfluxDB<br>• Node-RED<br>• Grafana |
+| Application Support | Node.js |
+| Technology Stack | • MQTT<br>• InfluxDB<br>• Node-RED<br>• Grafana |
+| MQTT Broker | EMQX |
 | Communications Protocol | • RS485<br>• Modbus RTU (Remote Terminal Unit)<br>• Message Queuing Telemetry Transport (MQTT) |
 | IoT Architecture | 4 Layer |
 | Programming Language | C/C++ |
-| Arduino Library | • WiFi (default)<br>• MQTT<br>• ArduinoJson<br>• ModbusMaster |
+| Arduino Library | • WiFi (default)<br>• PubSubClient by Nick O'Leary (Version: 2.8)<br>• ArduinoJson by Benoit Blanchon (Version: 6.19.4)<br>• ModbusMaster by Doc Walker (Version: 2.0.1) |
+| Node-RED Pallete | • node-red (default)<br>• node-red-contrib-influxdb |
 | Sensor | XY-MD02: Temperature & Humidity Sensor (x1) |
 | Other Components | • USB type C Cable - USB type A (x1)<br>• ESP32-S3 DEVKIT-C N16R8 expansion board (x1)<br>• Jumper cable (1 set)<br>• Socket female jack DC (x1)<br>• Adaptor DC 5V (x1)<br>• Adaptor DC 9V 1A (x1)<br>• MAX485 TTL to RS-485 Converter (x1)<br>• PCB Dot Matrix Single Layer (x1)<br>• Project Box X5 (x1)<br>• Screws (x4)<br>• Bolts M3 x 12 (x6)<br>• Bolts M3 x 16 (x2)<br>• Bolts M4 x 30 (x2)<br>• Nuts M3 (x10)<br>• Nuts M4 (x2) |
 
