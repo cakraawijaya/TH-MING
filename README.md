@@ -101,12 +101,12 @@ This project focuses on real-time temperature and humidity monitoring using the 
 <br><br>
 
 ## PlatformIO Setup
-Coming Soon
+Upcoming
 
 <br><br>
 
 ## InfluxDB Setup
-Coming Soon
+Upcoming
 
 <br><br>
 
@@ -160,7 +160,7 @@ Coming Soon
 <br><br>
 
 ## Grafana Setup
-Coming Soon
+Upcoming
 
 <br><br>
 
