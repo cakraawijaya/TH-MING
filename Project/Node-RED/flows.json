@@ -1,0 +1,141 @@
+[
+    {
+        "id": "8a7838b26947d1fd",
+        "type": "tab",
+        "label": "TH-MING",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "cca1d9ee394b40ca",
+        "type": "mqtt in",
+        "z": "8a7838b26947d1fd",
+        "name": "Data JSON",
+        "topic": "YOUR_TOPIC_LEVEL1/sht20",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "f0aa8899bc572163",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 170,
+        "y": 180,
+        "wires": [
+            [
+                "aea67ae648cf7dd5"
+            ]
+        ]
+    },
+    {
+        "id": "4fe95ce128ba01d0",
+        "type": "debug",
+        "z": "8a7838b26947d1fd",
+        "name": "Debug",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 550,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "aea67ae648cf7dd5",
+        "type": "function",
+        "z": "8a7838b26947d1fd",
+        "name": "Parsing data",
+        "func": "var temperature = msg.payload.temperature;\nvar humidity = msg.payload.humidity;\n\nreturn [\n    {\n        payload: {\n            temperature: temperature,\n            humidity: humidity\n        }\n    }\n];",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 370,
+        "y": 180,
+        "wires": [
+            [
+                "4fe95ce128ba01d0",
+                "a59a34bd7dc71d2b"
+            ]
+        ]
+    },
+    {
+        "id": "a59a34bd7dc71d2b",
+        "type": "influxdb out",
+        "z": "8a7838b26947d1fd",
+        "influxdb": "25af1f40e6589483",
+        "name": "db_thming",
+        "measurement": "data_json",
+        "precision": "",
+        "retentionPolicy": "",
+        "database": "database",
+        "precisionV18FluxV20": "ms",
+        "retentionPolicyV18Flux": "",
+        "org": "YOUR_ORGANIZATION",
+        "bucket": "YOUR_BUCKET_NAME",
+        "x": 570,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "f0aa8899bc572163",
+        "type": "mqtt-broker",
+        "name": "MQTT Broker (EMQX)",
+        "broker": "broker.emqx.io",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "25af1f40e6589483",
+        "type": "influxdb",
+        "hostname": "127.0.0.1",
+        "port": 8086,
+        "protocol": "http",
+        "database": "database",
+        "name": "InfluxDB Cloud",
+        "usetls": false,
+        "tls": "",
+        "influxdbVersion": "2.0",
+        "url": "https://us-east-1-1.aws.cloud2.influxdata.com/",
+        "timeout": 10,
+        "rejectUnauthorized": true
+    },
+    {
+        "id": "20b3e2e12106170b",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-contrib-influxdb": "0.7.0"
+        }
+    }
+]
