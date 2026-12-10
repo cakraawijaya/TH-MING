@@ -24,7 +24,7 @@ Proyek ini berfokus pada pemantauan suhu dan kelembapan secara real-time menggun
 | Bahasa Pemrograman | C/C++ |
 | Pustaka Arduino | • WiFi (default)<br>• PubSubClient oleh Nick O'Leary (Versi: 2.8)<br>• ArduinoJson oleh Benoit Blanchon (Versi: 6.19.4)<br>• ModbusMaster oleh Doc Walker (Versi: 2.0.1) |
 | Palet Node-RED | • node-red (default)<br>• node-red-contrib-influxdb |
-| Ekstensi VS Code | • PlatformIO IDE<br>• C/C++ Extension Pack<br>• Even Better TOML |
+| Ekstensi VS Code | • PlatformIO IDE<br>• C/C++ Extension Pack |
 | Sensor | XY-MD02: Sensor Suhu & Kelembapan (x1) |
 | Komponen Lainnya | • Kabel USB tipe C - USB tipe A (x1)<br>• Papan ekspansi ESP32-S3 DEVKIT-C N16R8 (x1)<br>• Kabel jumper (1 set)<br>• Socket female jack DC (x1)<br>• Adaptor DC 5V (x1)<br>• Adaptor DC 9V 1A (x1)<br>• Konverter MAX485 TTL ke RS-485 (x1)<br>• PCB Dot Matrix Single Layer (x1)<br>• Header Pin Female Single Row 1x40 (x1)<br>• Header Pin Female Double Row 2x40 (x1)<br>• Box Proyek X5 (x1)<br>• Sekrup (x4)<br>• Baut M3 x 12 (x6)<br>• Baut M3 x 16 (x2)<br>• Baut M4 x 30 (x2)<br>• Mur M3 (x10)<br>• Mur M4 (x2) |
 
@@ -102,7 +102,39 @@ Proyek ini berfokus pada pemantauan suhu dan kelembapan secara real-time menggun
 <br><br>
 
 ## Pengaturan PlatformIO
-Mendatang
+1. Buka aplikasi ``` Visual Studio Code ```.<br><br>
+
+2. Klik ``` Extensions ```, atau buka dengan menekan: ``` Ctrl + Shift + X ``` -> lalu pasang semua ekstensi yang diperlukan.<br><br>
+
+3. Klik ``` Open ``` di bagian sebelah kiri untuk membuka ``` PlatformIO IDE ```.<br><br>
+
+4. Klik ``` Platforms ``` -> instal ``` Espressif 32 ```.<br><br>
+
+5. Klik ``` + New Project ``` di bagian sebelah kanan.<br><br>
+
+6. Berikan nama ``` TH-MING ``` untuk project kali ini.<br><br>
+
+7. Pilih board Espressif 32: ``` 4D Systems GEN4-ESP32 16MB (ESP32S3-R8N16) ```.<br><br>
+
+8. Pilih Framework: ``` Arduino ```.<br><br>
+
+9. Silakan pilih lokasi untuk menyimpan proyek ini di mana pun Anda mau.<br><br>
+
+10. Klik ``` Finish ``` -> Tunggu beberapa saat hingga proyek berhasil dibuat.<br><br>
+
+11. Salin seluruh isi direktori: ``` TH-MING/Project/PlatformIO/ ``` dari repositori GitHub, kemudian timpa seluruh isi proyek yang baru saja dibuat dengan file-file tersebut.<br><br>
+
+12. Kemudian buka kode program: ``` main.cpp ```.<br><br>
+
+13. Ubah ``` Nama WiFi ```, ``` Kata Sandi WiFi ```, dan sebagainya sesuai dengan apa yang anda gunakan saat ini.<br><br>
+
+14. Sambungkan Board ESP32 ke PC Anda.<br><br>
+
+15. Klik ``` Upload ```, atau akses melalui Terminal dengan mengetik: ``` pio run -t upload ```.<br><br>
+
+16. Jika masih ada masalah saat unggah program, maka coba periksa pada bagian ``` driver ``` / ``` port ``` / ``` yang lainnya ```.<br><br>
+
+17. Klik ``` Serial Monitor ```, atau akses melalui Terminal dengan mengetik: ``` pio device monitor -b 115200 ``` untuk melihat data sensor XY-MD02.
 
 <br><br>
 

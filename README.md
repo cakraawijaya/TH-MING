@@ -24,7 +24,7 @@ This project focuses on real-time temperature and humidity monitoring using the 
 | Programming Language | C/C++ |
 | Arduino Library | • WiFi (default)<br>• PubSubClient by Nick O'Leary (Version: 2.8)<br>• ArduinoJson by Benoit Blanchon (Version: 6.19.4)<br>• ModbusMaster by Doc Walker (Version: 2.0.1) |
 | Node-RED Pallete | • node-red (default)<br>• node-red-contrib-influxdb |
-| VS Code Extensions | • PlatformIO IDE<br>• C/C++ Extension Pack<br>• Even Better TOML |
+| VS Code Extensions | • PlatformIO IDE<br>• C/C++ Extension Pack |
 | Sensor | XY-MD02: Temperature & Humidity Sensor (x1) |
 | Other Components | • USB type C Cable - USB type A (x1)<br>• ESP32-S3 DEVKIT-C N16R8 expansion board (x1)<br>• Jumper cable (1 set)<br>• Socket female jack DC (x1)<br>• Adaptor DC 5V (x1)<br>• Adaptor DC 9V 1A (x1)<br>• MAX485 TTL to RS-485 Converter (x1)<br>• PCB Dot Matrix Single Layer (x1)<br>• Header Pin Female Single Row 1x40 (x1)<br>• Header Pin Female Double Row 2x40 (x1)<br>• Project Box X5 (x1)<br>• Screws (x4)<br>• Bolts M3 x 12 (x6)<br>• Bolts M3 x 16 (x2)<br>• Bolts M4 x 30 (x2)<br>• Nuts M3 (x10)<br>• Nuts M4 (x2) |
 
@@ -102,10 +102,41 @@ This project focuses on real-time temperature and humidity monitoring using the 
 <br><br>
 
 ## PlatformIO Setup
-Upcoming
+1. Open the ``` Visual Studio Code ``` app.<br><br>
+
+2. Click ``` Extensions ```, or access it by pressing: ``` Ctrl + Shift + X ``` -> then install all the necessary extensions.<br><br>
+
+3. Click ``` Open ``` on the left side to open ``` PlatformIO IDE ```.<br><br>
+
+4. Click ``` Platforms ``` -> install ``` Espressif 32 ```.<br><br>
+
+5. Click ``` + New Project ``` on the right side.<br><br>
+
+6. Name the project ``` TH-MING ``` for this project.<br><br>
+
+7. Select the Espressif 32 board: ``` 4D Systems GEN4-ESP32 16MB (ESP32S3-R8N16) ```.<br><br>
+
+8. Select a Framework: ``` Arduino ```.<br><br>
+
+9. Please choose a location to save the project wherever you like.<br><br>
+
+10. Click ``` Finish ``` -> Wait a few moments for the project to be successfully created.<br><br>
+
+11. Copy the entire contents of the directory: ``` TH-MING/Project/PlatformIO/ ``` from the GitHub repository, then overwrite the contents of the project you just created with those files.<br><br>
+
+12. Then open the program code: ``` main.cpp ```.<br><br>
+
+13. Change the ``` WiFi Name ```, ``` WiFi Password ```, and so on according to what you are currently using.<br><br>
+
+14. Connect the ESP32 board to your PC.<br><br>
+
+15. Click ``` Upload ```, or access it via the Terminal by typing: ``` pio run -t upload ```.<br><br>
+
+16. If there is still a problem when uploading the program, then try checking the ``` driver ``` / ``` port ``` / ``` others ``` section.<br><br>
+
+17. Click ``` Serial Monitor ```, or access it via Terminal by typing: ``` pio device monitor -b 115200 ``` to view the XY-MD02 sensor data.
 
 <br><br>
-
 ## InfluxDB Setup
 1. Open the official website ``` InfluxDB ``` :
 
