@@ -106,7 +106,45 @@ Mendatang
 <br><br>
 
 ## Pengaturan InfluxDB
-Mendatang
+1. Buka situs resmi ``` InfluxDB ``` :
+
+   <table><tr><td width="810">
+   
+   ```
+   https://www.influxdata.com/
+   ```
+
+   </td></tr></table><br>
+   
+2. Klik ``` Sign in ``` -> Pilih ``` Log in to InfluxDB Cloud 2.0 or Cloud Serverless```.<br><br>
+
+3. Atur nama akun dan nama organisasi sesuai preferensi Anda.<br><br>
+
+4. Selanjutnya, buat sebuah bucket. Begini caranya: pilih ``` Buckets ``` -> ``` Create Bucket ``` -> tentukan nama bucket sesuai kebutuhan -> ``` CREATE ```.<br><br>
+
+5. Kemudian, buat token API untuk integrasi sistem. Begini caranya: pilih ``` API TOKENS ``` -> ``` + GENERATE API TOKENS ``` -> ``` Custom API Token ``` -> ``` Buckets ``` -> Cari bucket yang telah Anda buat, lalu centang kotak di bagian ``` Read ``` dan ``` Write ``` -> Kemudian pilih ``` GENERATE ```.<br><br>
+
+6. Buka bagian ``` Data Explorer ``` -> ``` Select bucket... ``` di bagian ``` Bucket ``` -> Cari bucket yang diinginkan -> ``` Select measurement... ``` di bagian ``` Measurement ``` -> Centang semua measurement di bagian ``` Fields ``` -> Matikan tombol sakelar ``` SQL Sync ```.<br><br>
+
+7. Salin dan tempel kueri di bawah ini ke dalam ``` Query Editor ``` InfluxDB.<br><br>
+
+   <table><tr><td width="810">
+   
+   ```sql
+   SELECT
+      time AS "Time",
+      CAST("humidity" AS DOUBLE) AS "Humidity",
+      CAST("temperature" AS DOUBLE) AS "Temperature"
+   FROM "data_json"
+   WHERE
+      time >= now() - INTERVAL '1 hour'
+      AND ("humidity" IS NOT NULL OR "temperature" IS NOT NULL)
+      ORDER BY time DESC
+   ```
+
+   </td></tr></table><br>
+
+8. Klik ``` RUN ```. Anda akan melihat data sensor di bagian ``` TABLE ``` dan ``` GRAPH ```, yang diperbarui secara real-time.
 
 <br><br>
 

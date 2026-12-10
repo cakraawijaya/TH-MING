@@ -106,7 +106,45 @@ Upcoming
 <br><br>
 
 ## InfluxDB Setup
-Upcoming
+1. Open the official website ``` InfluxDB ``` :
+
+   <table><tr><td width="810">
+   
+   ```
+   https://www.influxdata.com/
+   ```
+
+   </td></tr></table><br>
+   
+2. Click ``` Sign in ``` -> Select ``` Log in to InfluxDB Cloud 2.0 or Cloud Serverless```.<br><br>
+
+3. Set your account name and organization name according to your preferences.<br><br>
+
+4. Next, create a bucket. Here’s how: select ``` Buckets ``` -> ``` Create Bucket ``` -> specify a bucket name as needed -> ``` CREATE ```.<br><br>
+
+5. Next, create an API token for system integration. Here’s how: select ``` API TOKENS ``` -> ``` + GENERATE API TOKENS ``` -> ``` Custom API Token ``` -> ``` Buckets ``` -> Find the bucket you created, then check the ```Read``` and ```Write``` boxes -> Then select ``` GENERATE ```.<br><br>
+
+6. Open the ``` Data Explorer ``` section -> ``` Select bucket... ``` in the ``` Bucket ``` section -> Search for the desired bucket -> ``` Select measurement... ``` in the ``` Measurement ``` section -> Check all measurements in the ``` Fields ``` section -> Turn off the ``` SQL Sync ``` toggle switch.<br><br>
+
+7. Copy and paste the query below into the InfluxDB ```Query Editor```.<br><br>
+
+   <table><tr><td width="810">
+   
+   ```sql
+   SELECT
+      time AS "Time",
+      CAST("humidity" AS DOUBLE) AS "Humidity",
+      CAST("temperature" AS DOUBLE) AS "Temperature"
+   FROM "data_json"
+   WHERE
+      time >= now() - INTERVAL '1 hour'
+      AND ("humidity" IS NOT NULL OR "temperature" IS NOT NULL)
+      ORDER BY time DESC
+   ```
+
+   </td></tr></table><br>
+
+8. Click ``` RUN ```. You will see the sensor data in the ``` TABLE ``` and ``` GRAPH ``` sections, which are updated in real time.
 
 <br><br>
 
