@@ -102,7 +102,39 @@ Proyek ini berfokus pada pemantauan suhu dan kelembapan secara real-time menggun
 <br><br>
 
 ## Pengaturan PlatformIO
-Mendatang
+1. Buka aplikasi ``` Visual Studio Code ```.<br><br>
+
+2. Klik ``` Extensions ```, atau buka dengan menekan: ``` Ctrl + Shift + X ``` -> lalu pasang semua ekstensi yang diperlukan.<br><br>
+
+3. Klik ``` Open ``` di bagian sebelah kiri untuk membuka ``` PlatformIO IDE ```.<br><br>
+
+4. Klik ``` Platforms ``` -> instal ``` Espressif 32 ```.<br><br>
+
+5. Klik ``` + New Project ``` di bagian sebelah kanan.<br><br>
+
+6. Berikan nama ``` TH-MING ``` untuk project kali ini.<br><br>
+
+7. Pilih board Espressif 32: ``` 4D Systems GEN4-ESP32 16MB (ESP32S3-R8N16) ```.<br><br>
+
+8. Pilih Framework: ``` Arduino ```.<br><br>
+
+9. Silakan pilih lokasi untuk menyimpan proyek ini di mana pun Anda mau.<br><br>
+
+10. Klik ``` Finish ``` -> Tunggu beberapa saat hingga proyek berhasil dibuat.<br><br>
+
+11. Salin seluruh isi direktori: ``` TH-MING/Project/PlatformIO/ ``` dari repositori GitHub, kemudian timpa seluruh isi proyek yang baru saja dibuat dengan file-file tersebut.<br><br>
+
+12. Kemudian buka kode program: ``` main.cpp ```.<br><br>
+
+13. Ubah ``` Nama WiFi ```, ``` Kata Sandi WiFi ```, dan sebagainya sesuai dengan apa yang anda gunakan saat ini.<br><br>
+
+14. Sambungkan Board ESP32 ke PC Anda.<br><br>
+
+15. Klik ``` Upload ```, atau akses melalui Terminal dengan mengetik: ``` pio run -t upload ```.<br><br>
+
+16. Jika masih ada masalah saat unggah program, maka coba periksa pada bagian ``` driver ``` / ``` port ``` / ``` yang lainnya ```.<br><br>
+
+17. Klik ``` Serial Monitor ```, atau akses melalui Terminal dengan mengetik: ``` pio device monitor -b 115200 ``` untuk melihat data sensor XY-MD02.
 
 <br><br>
 
