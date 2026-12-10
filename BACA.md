@@ -13,7 +13,7 @@ Proyek ini berfokus pada pemantauan suhu dan kelembapan secara real-time menggun
 | Bagian | Deskripsi |
 | --- | --- |
 | Papan Pengembangan | ESP32-S3 DEVKIT-C N16R8 |
-| Editor Kode | Visual Studio Code - PlatformIO IDE |
+| Editor Kode | Visual Studio Code |
 | Kerangka Kerja | Arduino |
 | Driver | CP210X USB Driver |
 | Dukungan Aplikasi | Node.js |
@@ -24,20 +24,21 @@ Proyek ini berfokus pada pemantauan suhu dan kelembapan secara real-time menggun
 | Bahasa Pemrograman | C/C++ |
 | Pustaka Arduino | • WiFi (default)<br>• PubSubClient oleh Nick O'Leary (Versi: 2.8)<br>• ArduinoJson oleh Benoit Blanchon (Versi: 6.19.4)<br>• ModbusMaster oleh Doc Walker (Versi: 2.0.1) |
 | Palet Node-RED | • node-red (default)<br>• node-red-contrib-influxdb |
+| Ekstensi VS Code | • PlatformIO IDE<br>• C/C++ Extension Pack<br>• Even Better TOML |
 | Sensor | XY-MD02: Sensor Suhu & Kelembapan (x1) |
 | Komponen Lainnya | • Kabel USB tipe C - USB tipe A (x1)<br>• Papan ekspansi ESP32-S3 DEVKIT-C N16R8 (x1)<br>• Kabel jumper (1 set)<br>• Socket female jack DC (x1)<br>• Adaptor DC 5V (x1)<br>• Adaptor DC 9V 1A (x1)<br>• Konverter MAX485 TTL ke RS-485 (x1)<br>• PCB Dot Matrix Single Layer (x1)<br>• Header Pin Female Single Row 1x40 (x1)<br>• Header Pin Female Double Row 2x40 (x1)<br>• Box Proyek X5 (x1)<br>• Sekrup (x4)<br>• Baut M3 x 12 (x6)<br>• Baut M3 x 16 (x2)<br>• Baut M4 x 30 (x2)<br>• Mur M3 (x10)<br>• Mur M4 (x2) |
 
 <br><br>
 
 ## Download & Install
-1. Arduino IDE
+1. Visual Studio Code
 
    <table><tr><td width="810">
 
    ```
-   https://bit.ly/ArduinoIDE_Installer
+   https://bit.ly/VScode_Installer
    ```
-
+   
    </td></tr></table><br>
 
 2. CP210X USB Driver
