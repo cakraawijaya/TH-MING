@@ -112,13 +112,13 @@ This project focuses on real-time temperature and humidity monitoring using the 
 
 5. Click ``` + New Project ``` on the right side.<br><br>
 
-6. Name the project ``` TH-MING ``` for this project.<br><br>
+6. Name this project: ``` TH-MING ```.<br><br>
 
-7. Select the Espressif 32 board: ``` 4D Systems GEN4-ESP32 16MB (ESP32S3-R8N16) ```.<br><br>
+7. Select board: ``` 4D Systems GEN4-ESP32 16MB (ESP32S3-R8N16) ```.<br><br>
 
 8. Select a Framework: ``` Arduino ```.<br><br>
 
-9. Please choose a location to save the project wherever you like.<br><br>
+9. Please choose a location to save this project wherever you like.<br><br>
 
 10. Click ``` Finish ``` -> Wait a few moments for the project to be successfully created.<br><br>
 
@@ -150,7 +150,7 @@ This project focuses on real-time temperature and humidity monitoring using the 
    
 2. Click ``` Sign in ``` -> Select ``` Log in to InfluxDB Cloud 2.0 or Cloud Serverless```.<br><br>
 
-3. Set your account name and organization name according to your preferences.<br><br>
+3. Set account name and organization name according to your preferences.<br><br>
 
 4. Next, create a bucket. Here’s how: select ``` Buckets ``` -> ``` Create Bucket ``` -> specify a bucket name as needed -> ``` CREATE ```.<br><br>
 
@@ -158,7 +158,7 @@ This project focuses on real-time temperature and humidity monitoring using the 
 
 6. Open the ``` Data Explorer ``` section -> ``` Select bucket... ``` in the ``` Bucket ``` section -> Search for the desired bucket -> ``` Select measurement... ``` in the ``` Measurement ``` section -> Check all measurements in the ``` Fields ``` section -> Turn off the ``` SQL Sync ``` toggle switch.<br><br>
 
-7. Copy and paste the query below into the InfluxDB ```Query Editor```.<br><br>
+7. Copy and paste this query below into the InfluxDB ```Query Editor```.<br>
 
    <table><tr><td width="810">
    

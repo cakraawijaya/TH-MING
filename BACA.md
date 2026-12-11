@@ -30,7 +30,7 @@ Proyek ini berfokus pada pemantauan suhu dan kelembapan secara real-time menggun
 
 <br><br>
 
-## Download & Install
+## Unduh & Instal
 1. Visual Studio Code
 
    <table><tr><td width="810">
@@ -112,9 +112,9 @@ Proyek ini berfokus pada pemantauan suhu dan kelembapan secara real-time menggun
 
 5. Klik ``` + New Project ``` di bagian sebelah kanan.<br><br>
 
-6. Berikan nama ``` TH-MING ``` untuk project kali ini.<br><br>
+6. Beri nama proyek ini: ``` TH-MING ```.<br><br>
 
-7. Pilih board Espressif 32: ``` 4D Systems GEN4-ESP32 16MB (ESP32S3-R8N16) ```.<br><br>
+7. Pilih board: ``` 4D Systems GEN4-ESP32 16MB (ESP32S3-R8N16) ```.<br><br>
 
 8. Pilih Framework: ``` Arduino ```.<br><br>
 
@@ -122,7 +122,7 @@ Proyek ini berfokus pada pemantauan suhu dan kelembapan secara real-time menggun
 
 10. Klik ``` Finish ``` -> Tunggu beberapa saat hingga proyek berhasil dibuat.<br><br>
 
-11. Salin seluruh isi direktori: ``` TH-MING/Project/PlatformIO/ ``` dari repositori GitHub, kemudian timpa seluruh isi proyek yang baru saja dibuat dengan file-file tersebut.<br><br>
+11. Salin seluruh isi direktori: ``` TH-MING/Project/PlatformIO/ ``` dari repositori GitHub, lalu ganti isi proyek yang baru saja Anda buat dengan file-file tersebut.<br><br>
 
 12. Kemudian buka kode program: ``` main.cpp ```.<br><br>
 
@@ -159,7 +159,7 @@ Proyek ini berfokus pada pemantauan suhu dan kelembapan secara real-time menggun
 
 6. Buka bagian ``` Data Explorer ``` -> ``` Select bucket... ``` di bagian ``` Bucket ``` -> Cari bucket yang diinginkan -> ``` Select measurement... ``` di bagian ``` Measurement ``` -> Centang semua measurement di bagian ``` Fields ``` -> Matikan tombol sakelar ``` SQL Sync ```.<br><br>
 
-7. Salin dan tempel kueri di bawah ini ke dalam ``` Query Editor ``` InfluxDB.<br><br>
+7. Salin dan tempel kueri di bawah ini ke dalam ``` Query Editor ``` InfluxDB.<br>
 
    <table><tr><td width="810">
    
