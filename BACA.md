@@ -273,19 +273,19 @@ Proyek ini berfokus pada pemantauan suhu dan kelembapan secara real-time menggun
 
 8. Pada bagian ``` URL and authentication ```, silakan atur seperti berikut ini :<br>
    
-   - URL* : &nbsp; ``` https://us-east-1-1.aws.cloud2.influxdata.com/ ```.
+   - URL* : &nbsp; ``` https://us-east-1-1.aws.cloud2.influxdata.com/ ```<br>
 
-   - Product* : &nbsp; ``` InfluxDB OSS 2.x ```.
+   - Product* : &nbsp; ``` InfluxDB OSS 2.x ```<br>
 
-   - Query language* : &nbsp; ``` Flux ```.<br><br>
+   - Query language* : &nbsp; ``` Flux ```<br><br>
 
 9. Pada bagian ``` Database settings ```, silakan atur seperti berikut ini :<br>
    
-   - Organization* : &nbsp; ``` Nama Organisasi Anda di InfluxDB ```.
+   - Organization* : &nbsp; ``` Your Organization's Name in InfluxDB ```<br>
 
-   - Default bucket* : &nbsp; ``` db_thming ```.
+   - Default bucket* : &nbsp; ``` db_thming ```<br>
 
-   - Token* : &nbsp; ``` Token InfluxDB Anda ```.<br><br>
+   - Token* : &nbsp; ``` Your InfluxDB Token ```<br><br>
 
 10. Klik tombol ``` Save & test ```.<br><br>
 
@@ -370,7 +370,7 @@ Aplikasi ini merupakan hasil karya saya sendiri dan bukan merupakan hasil plagia
 <br><br>
 
 ## LISENSI
-LISENSI MIT - Hak Cipta © 2026 - Devan C. M. Wijaya
+LISENSI MIT - Hak Cipta © 2026 - Devan C. M. Wijaya, S.Kom
 
 Dengan ini diberikan izin tanpa biaya kepada siapa pun yang mendapatkan salinan perangkat lunak ini dan file dokumentasi terkait perangkat lunak untuk menggunakannya tanpa batasan, termasuk namun tidak terbatas pada hak untuk menggunakan, menyalin, memodifikasi, menggabungkan, mempublikasikan, mendistribusikan, mensublisensikan, dan/atau menjual salinan Perangkat Lunak ini, dan mengizinkan orang yang menerima Perangkat Lunak ini untuk dilengkapi dengan persyaratan berikut:
 

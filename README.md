@@ -273,7 +273,7 @@ This project focuses on real-time temperature and humidity monitoring using the 
 
 8. In the ``` URL and authentication ``` section, please set it up as follows :<br>
    
-   - URL* : &nbsp; ``` https://us-east-1-1.aws.cloud2.influxdata.com/ ```.<br>
+   - URL* : &nbsp; ``` https://us-east-1-1.aws.cloud2.influxdata.com/ ```<br>
 
    - Product* : &nbsp; ``` InfluxDB OSS 2.x ```.<br>
 
