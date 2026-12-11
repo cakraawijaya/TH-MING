@@ -137,8 +137,9 @@ This project focuses on real-time temperature and humidity monitoring using the 
 17. Click ``` Serial Monitor ```, or access it via Terminal by typing: ``` pio device monitor -b 115200 ``` to view the XY-MD02 sensor data.
 
 <br><br>
+
 ## InfluxDB Setup
-1. Open the official website ``` InfluxDB ``` :
+1. Open the official ``` InfluxDB ``` website :
 
    <table><tr><td width="810">
    
@@ -230,7 +231,69 @@ This project focuses on real-time temperature and humidity monitoring using the 
 <br><br>
 
 ## Grafana Setup
-Upcoming
+1. Open the official ``` Grafana ``` website :
+
+   <table><tr><td width="810">
+   
+   ```
+   https://grafana.com
+   ```
+
+   </td></tr></table><br>
+   
+2. Please log in using the link below :
+
+   <table><tr><td width="810">
+   
+   ```
+   https://grafana.com/auth/sign-in
+   ```
+
+   </td></tr></table><br>
+
+   However, if you don't have an account yet, please create one first using the following link :
+
+   <table><tr><td width="810">
+   
+   ```
+   https://grafana.com/auth/sign-up/create-user?pg=login
+   ```
+
+   </td></tr></table><br>
+
+3. In the ``` Manage your Grafana Cloud stack ``` section, click the ``` Launch ``` button.<br><br>
+
+4. You will be automatically redirected to the ``` Grafana Cloud ``` page.<br><br>
+
+5. Then click ``` Connections ``` in the sidebar ->  then select ``` Add new connection ``` -> ``` InfluxDB ```.<br><br>
+
+6. In the ``` Connect InfluxDB ``` Pop-up window, select ``` InfluxDB Data Source ```.<br><br>
+
+7. Next, click ``` Add new data source ``` -> select ``` Set up manually ```.<br><br>
+
+8. In the ``` URL and authentication ``` section, please set it up as follows :<br>
+   
+   - URL* : &nbsp; ``` https://us-east-1-1.aws.cloud2.influxdata.com/ ```.<br>
+
+   - Product* : &nbsp; ``` InfluxDB OSS 2.x ```.<br>
+
+   - Query language* : &nbsp; ``` Flux ```.<br><br>
+
+9. In the ``` Database settings ``` section, please set it up as follows :<br>
+   
+   - Organization* : &nbsp; ``` Nama Organisasi Anda di InfluxDB ```.<br>
+
+   - Default bucket* : &nbsp; ``` db_thming ```.<br>
+
+   - Token* : &nbsp; ``` Token InfluxDB Anda ```.<br><br>
+
+10. Click the ``` Save & test ``` button.<br><br>
+
+11. In the ``` Dashboards ``` menu, click the ``` New ``` button -> select ``` Import dashboard ```.<br><br>
+
+12. In the ``` Import dashboard ``` menu, please upload the ``` dashboard.json ``` file located in ``` TH-MING/Project/Grafana/ ```.<br><br>
+
+13. Set ``` Auto Refresh ``` to every 10 seconds so that the display updates automatically.
 
 <br><br>
 
