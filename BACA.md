@@ -231,7 +231,69 @@ Proyek ini berfokus pada pemantauan suhu dan kelembapan secara real-time menggun
 <br><br>
 
 ## Pengaturan Grafana
-Mendatang
+1. Buka situs resmi ``` Grafana ``` :
+
+   <table><tr><td width="810">
+   
+   ```
+   https://grafana.com
+   ```
+
+   </td></tr></table><br>
+   
+2. Silakan masuk menggunakan tautan di bawah ini :
+
+   <table><tr><td width="810">
+   
+   ```
+   https://grafana.com/auth/sign-in
+   ```
+
+   </td></tr></table><br>
+
+   Namun, jika Anda belum memiliki akun, silakan buat akun terlebih dahulu melalui tautan berikut :
+
+   <table><tr><td width="810">
+   
+   ```
+   https://grafana.com/auth/sign-up/create-user?pg=login
+   ```
+
+   </td></tr></table><br>
+
+3. Pada bagian ``` Manage your Grafana Cloud stack ```, klik tombol ``` Launch ```.<br><br>
+
+4. Anda akan secara otomatis dialihkan ke halaman ``` Grafana Cloud ```.<br><br>
+
+5. Kemudian klik ``` Connections ``` di bagian sidebar ->  lalu pilih ``` Add new connection ``` -> ``` InfluxDB ```.<br><br>
+
+6. Pada jendela Pop-up ``` Connect InfluxDB ```, pilih ``` InfluxDB Data Source ```.<br><br>
+
+7. Selanjutnya, klik ``` Add new data source ``` -> pilih ``` Set up manually ```.<br><br>
+
+8. Pada bagian ``` URL and authentication ```, silakan atur seperti berikut ini :<br>
+   
+   - URL* : &nbsp; ``` https://us-east-1-1.aws.cloud2.influxdata.com/ ```.
+
+   - Product* : &nbsp; ``` InfluxDB OSS 2.x ```.
+
+   - Query language* : &nbsp; ``` Flux ```.<br><br>
+
+9. Pada bagian ``` Database settings ```, silakan atur seperti berikut ini :<br>
+   
+   - Organization* : &nbsp; ``` Nama Organisasi Anda di InfluxDB ```.
+
+   - Default bucket* : &nbsp; ``` db_thming ```.
+
+   - Token* : &nbsp; ``` Token InfluxDB Anda ```.<br><br>
+
+10. Klik tombol ``` Save & test ```.<br><br>
+
+11. Pada menu ``` Dashboards ```, klik tombol ``` New ``` -> pilih ``` Import dashboard ```.<br><br>
+
+12. Pada menu ``` Import dashboard ```, silakan upload file ``` dashboard.json ``` yang terletak di ``` TH-MING/Project/Grafana/ ```.<br><br>
+
+13. Atur ``` Auto Refresh ``` menjadi setiap 10 detik agar tampilan dapat diperbarui secara otomatis.
 
 <br><br>
 
