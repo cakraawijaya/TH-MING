@@ -275,17 +275,17 @@ This project focuses on real-time temperature and humidity monitoring using the 
    
    - URL* : &nbsp; ``` https://us-east-1-1.aws.cloud2.influxdata.com/ ```<br>
 
-   - Product* : &nbsp; ``` InfluxDB OSS 2.x ```.<br>
+   - Product* : &nbsp; ``` InfluxDB OSS 2.x ```<br>
 
-   - Query language* : &nbsp; ``` Flux ```.<br><br>
+   - Query language* : &nbsp; ``` Flux ```<br><br>
 
 9. In the ``` Database settings ``` section, please set it up as follows :<br>
    
-   - Organization* : &nbsp; ``` Your Organization's Name in InfluxDB ```.<br>
+   - Organization* : &nbsp; ``` Your Organization's Name in InfluxDB ```<br>
 
-   - Default bucket* : &nbsp; ``` db_thming ```.<br>
+   - Default bucket* : &nbsp; ``` db_thming ```<br>
 
-   - Token* : &nbsp; ``` Your InfluxDB Token ```.<br><br>
+   - Token* : &nbsp; ``` Your InfluxDB Token ```<br><br>
 
 10. Click the ``` Save & test ``` button.<br><br>
 
