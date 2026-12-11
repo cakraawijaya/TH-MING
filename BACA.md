@@ -281,11 +281,11 @@ Proyek ini berfokus pada pemantauan suhu dan kelembapan secara real-time menggun
 
 9. Pada bagian ``` Database settings ```, silakan atur seperti berikut ini :<br>
    
-   - Organization* : &nbsp; ``` Your Organization's Name in InfluxDB ```<br>
+   - Organization* : &nbsp; ``` Nama Organisasi Anda di InfluxDB ```<br>
 
    - Default bucket* : &nbsp; ``` db_thming ```<br>
 
-   - Token* : &nbsp; ``` Your InfluxDB Token ```<br><br>
+   - Token* : &nbsp; ``` Token InfluxDB Anda ```<br><br>
 
 10. Klik tombol ``` Save & test ```.<br><br>
 

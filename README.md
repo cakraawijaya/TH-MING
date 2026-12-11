@@ -281,11 +281,11 @@ This project focuses on real-time temperature and humidity monitoring using the 
 
 9. In the ``` Database settings ``` section, please set it up as follows :<br>
    
-   - Organization* : &nbsp; ``` Nama Organisasi Anda di InfluxDB ```.<br>
+   - Organization* : &nbsp; ``` Your Organization's Name in InfluxDB ```.<br>
 
    - Default bucket* : &nbsp; ``` db_thming ```.<br>
 
-   - Token* : &nbsp; ``` Token InfluxDB Anda ```.<br><br>
+   - Token* : &nbsp; ``` Your InfluxDB Token ```.<br><br>
 
 10. Click the ``` Save & test ``` button.<br><br>
 
