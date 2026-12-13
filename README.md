@@ -101,6 +101,18 @@ This project focuses on real-time temperature and humidity monitoring using the 
 
 <br><br>
 
+## Basic Knowledge
+<table>
+<tr>
+<th width="840">5V Solution for the ESP32-S3 DEVKIT-C N16R8</th>
+</tr>
+<tr>
+<td align="center"><img src="Assets/Documentation/Basic Knowledge/5v-solution-esp32-s3-devkit-n16r8.jpg" alt="5v-solution"></td>
+</tr>
+</table>
+
+<br><br>
+
 ## PlatformIO Setup
 1. Open the ``` Visual Studio Code ``` app.<br><br>
 
