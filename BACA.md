@@ -101,6 +101,18 @@ Proyek ini berfokus pada pemantauan suhu dan kelembapan secara real-time menggun
 
 <br><br>
 
+## Pengetahuan Dasar
+<table>
+<tr>
+<th width="840">Solusi 5V untuk ESP32-S3 DEVKIT-C N16R8</th>
+</tr>
+<tr>
+<td align="center"><img src="Assets/Documentation/Basic Knowledge/5v-solution-esp32-s3-devkit-n16r8.jpg" alt="5v-solution"></td>
+</tr>
+</table>
+
+<br><br>
+
 ## Pengaturan PlatformIO
 1. Buka aplikasi ``` Visual Studio Code ```.<br><br>
 
